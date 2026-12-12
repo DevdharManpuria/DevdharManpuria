@@ -1,26 +1,68 @@
-<h2>Devdhar Manpuria (Dev)</h2>
+<h1>Devdhar Manpuria</h1>
+<p><sub>B.Tech EEE · BIT Mesra '27</sub></p>
 
-B.Tech (Electrical & Electronics Engineering) student at *BIT Mesra (Class of 2027)*, focused on software engineering and algorithmic problem solving.
+Hi, I'm Dev. I build full-stack web apps, backend APIs, interactive web projects, and CLI tools using TypeScript, React, Node.js, Java/Spring Boot, and C++. Outside of shipping projects, I spend a lot of time on competitive programming.
 
+<p>
+  <a href="https://devdharmanpuria.vercel.app"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/devdharmanpuria"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://codeforces.com/profile/DevdharManpuria"><img src="https://img.shields.io/badge/Codeforces_·_Expert_(1750)-18181b?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>&nbsp;
+  <a href="https://leetcode.com/DevdharManpuria"><img src="https://img.shields.io/badge/LeetCode_·_700%2B-18181b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+</p>
 
-<h2>About</h2>
+<br/>
 
-I work primarily on data structures, algorithms, and backend systems, and enjoy building things end-to-end when needed. I prefer learning by implementation rather than theory alone.
+### Projects
 
-Alongside core SDE preparation, I have recently started exploring quantitative finance through Python-based, math-driven experiments.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/DevdharManpuria/devchess">devchess</a></strong><br/>
+      <sub>TypeScript · React · Node.js · WebSockets</sub><br/><br/>
+      Real-time multiplayer chess in the browser with instant matchmaking and server-validated moves over WebSockets.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/DevdharManpuria/agentic-task-manager">agentic-task-manager</a></strong><br/>
+      <sub>Java · Spring Boot · MySQL · MongoDB</sub><br/><br/>
+      Spring Boot REST API with stateless JWT authentication, dual MySQL/MongoDB persistence, and an LLM tool-calling command endpoint.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://manstory-liart.vercel.app/">Manstory</a></strong><br/>
+      <sub>HTML · CSS · ES Modules · SVG</sub><br/><br/>
+      <em>Dark Lines</em> — an interactive ten-chapter digital monograph on the history of science with custom SVG diagrams, archival plates, and zero runtime dependencies.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://cinefile-beige.vercel.app">Cinefile</a></strong><br/>
+      <sub>TypeScript · React · GSAP · Lenis · Web Audio</sub><br/><br/>
+      Scroll-choreographed 35mm/70mm cinema archive with smooth inertia scrolling and procedural Web Audio effects.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong><a href="https://github.com/DevdharManpuria/codecrafters-shell-java">codecrafters-shell-java</a></strong><br/>
+      <sub>Java · POSIX</sub><br/><br/>
+      POSIX-compliant command-line shell built from scratch with quoting, piping, and I/O redirection.
+    </td>
+  </tr>
+</table>
 
+<br/>
 
-<h2>Competitive Programming</h2>
+### Tech & Competitive Programming
 
-* Codeforces: *Expert (1750)* — [https://codeforces.com/profile/DevdharManpuria](https://codeforces.com/profile/DevdGamer)
-* LeetCode: 700+ problems solved — [https://leetcode.com/DevdharManpuria](https://leetcode.com/u/DevGamesdtn/)
-
-
-<h2>Interests</h2>
-
-* Software engineering and backend systems
-* Algorithmic and mathematical problem solving
-* Quantitative and data-driven approaches
- 
-
-LinkedIn: [www.linkedin.com/in/devdharmanpuria](https://www.linkedin.com/in/devdharmanpuria)
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td><kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Java</kbd> <kbd>C++</kbd> <kbd>Python</kbd></td>
+  </tr>
+  <tr>
+    <td><strong>Web & Backend</strong></td>
+    <td><kbd>React</kbd> <kbd>Node.js</kbd> <kbd>Spring Boot</kbd> <kbd>WebSockets</kbd> <kbd>MySQL</kbd> <kbd>MongoDB</kbd></td>
+  </tr>
+  <tr>
+    <td><strong>Problem Solving</strong></td>
+    <td><a href="https://codeforces.com/profile/DevdharManpuria">Codeforces</a> — Expert (1750) &nbsp;·&nbsp; <a href="https://leetcode.com/DevdharManpuria">LeetCode</a> — 700+ solved</td>
+  </tr>
+</table>
