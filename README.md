@@ -2,7 +2,7 @@
 
 **B.Tech EEE · BIT Mesra '27**
 
-Hi, I'm Dev. I build full-stack web apps, backend APIs, interactive web projects, and CLI tools using TypeScript, React, Node.js, Java/Spring Boot, and C++. Outside of shipping projects, I spend a lot of time on competitive programming.
+Hi, I'm Dev. I build full-stack web apps, backend APIs, interactive web projects, and CLI tools using TypeScript, React, Node.js, Java/Spring Boot, and C++. Outside of shipping projects, I like algorithmic problem solving, playing chess and anything else that is exciting !
 
 <p>
   <a href="https://devdharmanpuria.vercel.app"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
