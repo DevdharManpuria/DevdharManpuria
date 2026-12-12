@@ -2,13 +2,13 @@
 
 **B.Tech EEE · BIT Mesra '27**
 
-Hi, I'm Dev. I build full-stack web apps, backend APIs, interactive web projects, and CLI tools using TypeScript, React, Node.js, Java/Spring Boot, and C++. Outside of shipping projects, I like algorithmic problem solving, playing chess and anything else that is exciting !
+Hi, I'm Dev. I build full-stack web apps, backend APIs, interactive web projects, and CLI tools using TypeScript, React, Node.js, Java/Spring Boot, and C++. Outside of shipping projects, I spend a lot of time on competitive programming.
 
 <p>
-  <a href="https://devdharmanpuria.vercel.app"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/devdharmanpuria"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://codeforces.com/profile/DevdharManpuria"><img src="https://img.shields.io/badge/Codeforces_·_Expert_(1750)-18181b?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://leetcode.com/DevdharManpuria"><img src="https://img.shields.io/badge/LeetCode_·_700%2B-18181b?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://devdharmanpuria.vercel.app"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square" height="28" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/devdharmanpuria"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" height="28" alt="LinkedIn" /></a>
+  <a href="https://codeforces.com/profile/DevdharManpuria"><img src="https://img.shields.io/badge/Codeforces_·_Expert_(1750)-18181b?style=flat-square" height="28" alt="Codeforces" /></a>
+  <a href="https://leetcode.com/DevdharManpuria"><img src="https://img.shields.io/badge/LeetCode_·_700%2B-18181b?style=flat-square" height="28" alt="LeetCode" /></a>
 </p>
 
 ### Projects
